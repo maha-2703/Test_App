@@ -1,5 +1,4 @@
 # README
 
 
-version control with git to a developer  is "maha" 
-this is very nice program
+fitst test repo  on the complite ruby on rails developer course by   developer  is "mashrur hossain" 
